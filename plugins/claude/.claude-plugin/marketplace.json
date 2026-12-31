@@ -1,0 +1,18 @@
+{
+  "name": "stromdesigner-reflexion",
+  "owner": {
+    "name": "Stromdesigner"
+  },
+  "description": "Reflexion – Means-End Chain für Claude",
+  "plugins": [
+    {
+      "name": "reflexion",
+      "description": "Reflexion untersucht mit Means-End Chain und Why-How Laddering, welche Bedürfnisse hinter Kaufentscheidungen, Produkten oder Gewohnheiten stehen können. Der Frage-Antwort-Baum zeigt den Weg vom konkreten Nutzen zu persönlichen Werten und kennzeichnet Hypothesen.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Stromdesigner/Reflexion-Means-End-Chain.git",
+        "path": "plugins/claude"
+      }
+    }
+  ]
+}

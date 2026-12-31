@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="3059" viewBox="0 0 1360 3059" font-family="DejaVu Sans, sans-serif" fill="#000000"><title>Reflexion – One apple every day</title><rect width="100%" height="100%" fill="#ffffff"/><g transform="translate(40 14) scale(.67)" fill="none" stroke-linecap="round" stroke-width="9">
+<path d="M25 51 Q64 6 103 51 M42 54 Q64 30 86 54" stroke="#000000"/>
+<path d="M25 77 Q64 122 103 77 M42 74 Q64 98 86 74" stroke="#000000"/>
+<circle cx="64" cy="64" r="9" fill="#000000"/></g>
+<text x="134" y="67" font-weight="bold" font-size="30">Reflexion <tspan fill="#000000" font-weight="normal"> / Means-End Chain</tspan></text>
+<text x="1095" y="65" font-size="22" fill="#000000" font-weight="bold">CASE  /  01</text>
+<path d="M60 99H1300" stroke="#646464" stroke-width="2" fill="none"/><text x="60" y="172" font-size="46" fill="#000000" font-weight="bold">Why do some people eat one apple every day?</text>
+<text x="60" y="222" font-size="26" fill="#000000" font-weight="normal">A person eats one apple every day.</text>
+<text x="60" y="267" font-size="24" fill="#000000" font-weight="normal">Three potentially meaningful attributes are the choice of fruit, the manageable quantity</text>
+<text x="60" y="301" font-size="24" fill="#000000" font-weight="normal">and the daily repetition.</text>
+<rect x="60" y="342" width="1240" height="121" fill="#f2f2f2" rx="14"/><text x="94" y="388" font-size="25" fill="#000000" font-weight="normal">A0: Eating one apple every day.</text>
+<text x="94" y="433" font-size="32" fill="#000000" font-weight="bold">F1 ↑ What does the person want to achieve?</text>
+<path d="M76 463V549H118" stroke="#555555" stroke-width="3" fill="none"/><circle cx="76" cy="549" r="7" fill="#000000"/><rect x="112" y="511" width="1188" height="76" fill="#f2f2f2" rx="14"/><text x="142" y="560" font-size="29" fill="#000000" font-weight="bold">01   Nutrition   →   Physical capability   →   Autonomy</text>
+<text x="172" y="635" font-size="20" fill="#000000" font-weight="bold">WHY  ↑</text>
+<text x="715" y="635" font-size="20" fill="#000000" font-weight="bold">HOW  ↓   /   RETURN PATH</text>
+<circle cx="133" cy="675" r="7" fill="#000000"/><text x="172" y="684" font-size="23" fill="#000000" font-weight="bold">A1: Eat healthily.</text>
+<text x="172" y="716" font-size="21" fill="#000000" font-weight="normal">[Hypothesis]</text>
+<path d="M685 674h15" stroke="#000000" stroke-width="2" fill="none"/><text x="715" y="684" font-size="23" fill="#000000" font-weight="normal">How? Eat fruit regularly. ↩ A0</text>
+<text x="172" y="767" font-size="23" fill="#000000" font-weight="normal">F2 ↑ Why eat healthily?</text>
+<circle cx="133" cy="794" r="7" fill="#000000"/><text x="172" y="803" font-size="23" fill="#000000" font-weight="bold">A2: Maintain physical health.</text>
+<text x="172" y="835" font-size="21" fill="#000000" font-weight="normal">[Hypothesis]</text>
+<path d="M685 793h15" stroke="#000000" stroke-width="2" fill="none"/><text x="715" y="803" font-size="23" fill="#000000" font-weight="normal">How? Eat healthily. ↩ A1</text>
+<text x="172" y="886" font-size="23" fill="#000000" font-weight="normal">F3 ↑ Why maintain physical health?</text>
+<circle cx="133" cy="913" r="7" fill="#000000"/><text x="172" y="922" font-size="23" fill="#000000" font-weight="bold">A3: Remain physically capable.</text>
+<text x="172" y="954" font-size="21" fill="#000000" font-weight="normal">[Hypothesis]</text>
+<path d="M685 912h15" stroke="#000000" stroke-width="2" fill="none"/><text x="715" y="922" font-size="23" fill="#000000" font-weight="normal">How? Maintain physical health. ↩ A2</text>
+<text x="172" y="1005" font-size="23" fill="#000000" font-weight="normal">F4 ↑ Why remain capable?</text>
+<circle cx="133" cy="1032" r="7" fill="#000000"/><text x="172" y="1041" font-size="23" fill="#000000" font-weight="bold">A4: Live independently.</text>
+<text x="172" y="1073" font-size="21" fill="#000000" font-weight="normal">[Hypothesis]</text>
+<path d="M685 1031h15" stroke="#000000" stroke-width="2" fill="none"/><text x="715" y="1041" font-size="23" fill="#000000" font-weight="normal">How? Remain capable. ↩ A3</text>
+<text x="172" y="1124" font-size="23" fill="#000000" font-weight="normal">F5 ↑ Why live independently?</text>
+<rect x="157" y="1129" width="517" height="79" fill="#f2f2f2" rx="9"/><circle cx="133" cy="1151" r="7" fill="#000000"/><text x="172" y="1160" font-size="23" fill="#000000" font-weight="bold">A5: Determine one's own life.</text>
+<text x="172" y="1192" font-size="21" fill="#000000" font-weight="normal">[Hypothesis: Autonomy]</text>
+<path d="M685 1150h15" stroke="#000000" stroke-width="2" fill="none"/><text x="715" y="1160" font-size="23" fill="#000000" font-weight="normal">How? Live independently. ↩ A4</text>
+<path d="M133 587V1151" stroke="#000000" stroke-width="2" fill="none"/><text x="172" y="1248" font-size="22" fill="#000000" font-weight="bold">Further why: Open.</text>
+<path d="M76 549V1369H118" stroke="#555555" stroke-width="3" fill="none"/><circle cx="76" cy="1369" r="7" fill="#000000"/><rect x="112" y="1331" width="1188" height="76" fill="#f2f2f2" rx="14"/><text x="142" y="1380" font-size="29" fill="#000000" font-weight="bold">02   Daily repetition   →   Self-discipline   →   Self-determination</text>
+<text x="172" y="1455" font-size="20" fill="#000000" font-weight="bold">WHY  ↑</text>
+<text x="715" y="1455" font-size="20" fill="#000000" font-weight="bold">HOW  ↓   /   RETURN PATH</text>
+<circle cx="133" cy="1495" r="7" fill="#000000"/><text x="172" y="1504" font-size="23" fill="#000000" font-weight="bold">A6: Maintain a daily routine.</text>
+<text x="172" y="1536" font-size="21" fill="#000000" font-weight="normal">[Hypothesis]</text>
+<path d="M685 1494h15" stroke="#000000" stroke-width="2" fill="none"/><text x="715" y="1504" font-size="23" fill="#000000" font-weight="normal">How? Repeat a manageable daily</text>
+<text x="715" y="1536" font-size="23" fill="#000000" font-weight="normal">action. ↩ A0</text>
+<text x="172" y="1587" font-size="23" fill="#000000" font-weight="normal">F6 ↑ Why maintain a daily routine?</text>
+<circle cx="133" cy="1614" r="7" fill="#000000"/><text x="172" y="1623" font-size="23" fill="#000000" font-weight="bold">A7: Keep commitments to oneself.</text>
+<text x="172" y="1655" font-size="21" fill="#000000" font-weight="normal">[Hypothesis]</text>
+<path d="M685 1613h15" stroke="#000000" stroke-width="2" fill="none"/><text x="715" y="1623" font-size="23" fill="#000000" font-weight="normal">How? Maintain a daily routine. ↩ A6</text>
+<text x="172" y="1706" font-size="23" fill="#000000" font-weight="normal">F7 ↑ Why keep these commitments?</text>
+<circle cx="133" cy="1733" r="7" fill="#000000"/><text x="172" y="1742" font-size="23" fill="#000000" font-weight="bold">A8: Experience self-discipline.</text>
+<text x="172" y="1774" font-size="21" fill="#000000" font-weight="normal">[Hypothesis]</text>
+<path d="M685 1732h15" stroke="#000000" stroke-width="2" fill="none"/><text x="715" y="1742" font-size="23" fill="#000000" font-weight="normal">How? Keep commitments. ↩ A7</text>
+<text x="172" y="1825" font-size="23" fill="#000000" font-weight="normal">F8 ↑ Why experience self-discipline?</text>
+<rect x="157" y="1830" width="517" height="79" fill="#f2f2f2" rx="9"/><circle cx="133" cy="1852" r="7" fill="#000000"/><text x="172" y="1861" font-size="23" fill="#000000" font-weight="bold">A9: Feel in control of one's actions.</text>
+<text x="172" y="1893" font-size="21" fill="#000000" font-weight="normal">[Hypothesis: Self-determination]</text>
+<path d="M685 1851h15" stroke="#000000" stroke-width="2" fill="none"/><text x="715" y="1861" font-size="23" fill="#000000" font-weight="normal">How? Exercise self-discipline. ↩ A8</text>
+<path d="M133 1407V1852" stroke="#000000" stroke-width="2" fill="none"/><text x="172" y="1949" font-size="22" fill="#000000" font-weight="bold">Further why: Open.</text>
+<path d="M76 1369V2070H118" stroke="#555555" stroke-width="3" fill="none"/><circle cx="76" cy="2070" r="7" fill="#000000"/><rect x="112" y="2032" width="1188" height="76" fill="#f2f2f2" rx="14"/><text x="142" y="2081" font-size="29" fill="#000000" font-weight="bold">03   Taste   →   Daily pleasure   →   Enjoyment</text>
+<text x="172" y="2156" font-size="20" fill="#000000" font-weight="bold">WHY  ↑</text>
+<text x="715" y="2156" font-size="20" fill="#000000" font-weight="bold">HOW  ↓   /   RETURN PATH</text>
+<circle cx="133" cy="2196" r="7" fill="#000000"/><text x="172" y="2205" font-size="23" fill="#000000" font-weight="bold">A10: Enjoy the taste.</text>
+<text x="172" y="2237" font-size="21" fill="#000000" font-weight="normal">[Hypothesis]</text>
+<path d="M685 2195h15" stroke="#000000" stroke-width="2" fill="none"/><text x="715" y="2205" font-size="23" fill="#000000" font-weight="normal">How? Eat an apple every day. ↩ A0</text>
+<text x="172" y="2288" font-size="23" fill="#000000" font-weight="normal">F9 ↑ Why enjoy the taste?</text>
+<circle cx="133" cy="2315" r="7" fill="#000000"/><text x="172" y="2324" font-size="23" fill="#000000" font-weight="bold">A11: Experience a pleasant</text>
+<text x="172" y="2355" font-size="23" fill="#000000" font-weight="bold">moment every day.</text>
+<text x="172" y="2387" font-size="21" fill="#000000" font-weight="normal">[Hypothesis]</text>
+<path d="M685 2345h15" stroke="#000000" stroke-width="2" fill="none"/><text x="715" y="2355" font-size="23" fill="#000000" font-weight="normal">How? Enjoy the taste. ↩ A10</text>
+<text x="172" y="2438" font-size="23" fill="#000000" font-weight="normal">F10 ↑ Why experience pleasant moments?</text>
+<rect x="157" y="2443" width="517" height="79" fill="#f2f2f2" rx="9"/><circle cx="133" cy="2465" r="7" fill="#000000"/><text x="172" y="2474" font-size="23" fill="#000000" font-weight="bold">A12: Experience joy in everyday life.</text>
+<text x="172" y="2506" font-size="21" fill="#000000" font-weight="normal">[Hypothesis: Enjoyment]</text>
+<path d="M685 2464h15" stroke="#000000" stroke-width="2" fill="none"/><text x="715" y="2474" font-size="23" fill="#000000" font-weight="normal">How? Experience pleasant moments. ↩ A11</text>
+<path d="M133 2108V2465" stroke="#000000" stroke-width="2" fill="none"/><text x="172" y="2562" font-size="22" fill="#000000" font-weight="bold">Further why: Open.</text>
+<path d="M60 2645H1300" stroke="#646464" stroke-width="2" fill="none"/><text x="60" y="2713" font-size="36" fill="#000000" font-weight="bold">Essence</text>
+<text x="60" y="2764" font-size="26" fill="#000000" font-weight="normal">The apple is a means of satisfying a potentially deeper psychological need:</text>
+<text x="60" y="2825" font-size="24" fill="#000000" font-weight="bold">Hypothesis A5: Autonomy through maintaining health.</text>
+<text x="60" y="2872" font-size="24" fill="#000000" font-weight="bold">Hypothesis A9: Self-determination through maintaining discipline.</text>
+<text x="60" y="2919" font-size="24" fill="#000000" font-weight="bold">Hypothesis A12: Enjoyment through experiencing daily pleasure.</text>
+<text x="60" y="2996" font-size="26" fill="#000000" font-weight="normal">Without individual responses, the actual underlying need cannot be determined.</text>
+</svg>

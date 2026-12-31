@@ -1,0 +1,29 @@
+{
+  "name": "reflexion",
+  "displayName": "Reflexion – Means-End Chain",
+  "version": "1.1.5",
+  "description": "Reflexion untersucht mit Means-End Chain und Why-How Laddering, welche Bedürfnisse hinter Kaufentscheidungen, Produkten oder Gewohnheiten stehen können. Der Frage-Antwort-Baum zeigt den Weg vom konkreten Nutzen zu persönlichen Werten und kennzeichnet Hypothesen.",
+  "author": {
+    "name": "Stromdesigner"
+  },
+  "homepage": "https://github.com/Stromdesigner/Reflexion-Means-End-Chain#readme",
+  "repository": "https://github.com/Stromdesigner/Reflexion-Means-End-Chain",
+  "license": "LicenseRef-Stromdesigner-Creator-1.0",
+  "keywords": [
+    "means-end-chain",
+    "laddering",
+    "why-how-laddering",
+    "customer-needs",
+    "consumer-behavior",
+    "user-research",
+    "product-discovery",
+    "self-reflection",
+    "motivation",
+    "Bedürfnisanalyse",
+    "Kaufmotive",
+    "Selbstreflexion",
+    "Marktforschung",
+    "лэддеринг",
+    "саморефлексия"
+  ]
+}

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" font-family="DejaVu Sans, sans-serif" fill="#000000">
+<title>Reflexion – Means-End Chain</title>
+<desc>Possible values behind one apple a day: autonomy, self-determination and enjoyment.</desc>
+<rect width="1280" height="640" fill="#ffffff"/>
+<g transform="translate(40 14) scale(.67)" fill="none" stroke-linecap="round" stroke-width="9">
+<path d="M25 51 Q64 6 103 51 M42 54 Q64 30 86 54" stroke="#000000"/>
+<path d="M25 77 Q64 122 103 77 M42 74 Q64 98 86 74" stroke="#000000"/>
+<circle cx="64" cy="64" r="9" fill="#000000"/></g>
+<text x="134" y="67" font-weight="bold" font-size="30">Reflexion <tspan fill="#000000" font-weight="normal"> / Means-End Chain</tspan></text>
+<text x="1220" y="64" text-anchor="end" fill="#000000" font-size="19" letter-spacing="3">HYPOTHESES</text>
+<path d="M60 100H1220" stroke="#646464"/>
+<g transform="translate(88 172)">
+<path d="M0 0C-35-23-54 8-28 45Q-20 58 0 51Q21 58 29 43C56 2 28-23 0 0Z" fill="#c73428"/>
+<path d="M0 0Q-1-18-11-25" stroke="#000000" fill="none" stroke-width="5" stroke-linecap="round"/>
+<path d="M2-7Q6-32 31-31Q27-9 2-7" fill="#33612c"/></g>
+<text x="164" y="200" font-size="46" font-weight="bold">Why eat one apple every day?</text>
+<path d="M640 237V299M235 299V270Q235 256 249 256H1031Q1045 256 1045 270V299" stroke="#454545" stroke-width="3" fill="none"/>
+<g text-anchor="middle">
+<g transform="translate(235 0)">
+<rect x="-175" y="299" width="350" height="73" rx="18" fill="#f2f2f2"/>
+<text y="346" font-weight="bold" font-size="29" fill="#000000">01   Nutrition</text>
+<path d="M0 372V410M0 463V501" stroke="#454545" stroke-width="3"/>
+<path d="M-7 405L0 414L7 405M-7 496L0 505L7 496" stroke="#454545" stroke-width="3" fill="none"/>
+<text y="448" font-size="26">Physical capability</text>
+<text y="545" fill="#000000" font-weight="bold" font-size="30">Autonomy</text></g>
+<g transform="translate(640 0)">
+<rect x="-175" y="299" width="350" height="73" rx="18" fill="#f2f2f2"/>
+<text y="346" font-weight="bold" font-size="29" fill="#000000">02   Daily repetition</text>
+<path d="M0 372V410M0 463V501" stroke="#454545" stroke-width="3"/>
+<path d="M-7 405L0 414L7 405M-7 496L0 505L7 496" stroke="#454545" stroke-width="3" fill="none"/>
+<text y="448" font-size="26">Self-discipline</text>
+<text y="545" fill="#000000" font-weight="bold" font-size="30">Self-determination</text></g>
+<g transform="translate(1045 0)">
+<rect x="-175" y="299" width="350" height="73" rx="18" fill="#f2f2f2"/>
+<text y="346" font-weight="bold" font-size="29" fill="#000000">03   Taste</text>
+<path d="M0 372V410M0 463V501" stroke="#454545" stroke-width="3"/>
+<path d="M-7 405L0 414L7 405M-7 496L0 505L7 496" stroke="#454545" stroke-width="3" fill="none"/>
+<text y="448" font-size="26">Daily pleasure</text>
+<text y="545" fill="#000000" font-weight="bold" font-size="30">Enjoyment</text></g>
+<text x="640" y="606" font-size="20" fill="#000000">The habit alone cannot tell us which need matters to the person.</text></g>
+</svg>

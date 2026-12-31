@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use Reflexion in research, please cite this software."
+type: software
+title: "Reflexion – Means-End Chain"
+authors:
+  - name: Stromdesigner
+    website: https://github.com/Stromdesigner
+repository-code: https://github.com/Stromdesigner/Reflexion-Means-End-Chain
+version: "1.1.5"
+license-url: "https://github.com/Stromdesigner/Reflexion-Means-End-Chain/blob/main/LICENSE"
+abstract: >-
+  Reflexion is an open-source ChatGPT plugin for exploring customer needs,
+  purchase decisions and personal motivations. It applies laddering interviews
+  and Why-How Laddering to connect attributes, consequences and values,
+  distinguishing statements from hypotheses in a question-and-answer tree.
+keywords:
+  - means-end chain
+  - laddering
+  - why-how laddering
+  - customer needs
+  - consumer behavior
+  - user research
+  - product discovery
+  - qualitative interviews
+  - self-reflection
+  - motivation
+  - decision making
+  - human values
+  - Bedürfnisanalyse
+  - Kaufmotive
+  - Selbstreflexion
+  - Tiefenreflexion
+  - Marktforschung
+  - лэддеринг
+  - анализ потребностей
+  - мотивация
+  - саморефлексия
+  - поведение потребителей
+  - ChatGPT
+  - Codex

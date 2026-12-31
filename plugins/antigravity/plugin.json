@@ -1,0 +1,14 @@
+{
+  "name": "reflexion",
+  "displayName": "Reflexion – Means-End Chain",
+  "version": "1.1.5",
+  "description": "Reflexion untersucht mit Means-End Chain und Why-How Laddering, welche Bedürfnisse hinter Kaufentscheidungen, Produkten oder Gewohnheiten stehen können. Der Frage-Antwort-Baum zeigt den Weg vom konkreten Nutzen zu persönlichen Werten und kennzeichnet Hypothesen.",
+  "logo": "assets/reflexion.svg",
+  "homepage": "https://github.com/Stromdesigner/Reflexion-Means-End-Chain#readme",
+  "repository": "https://github.com/Stromdesigner/Reflexion-Means-End-Chain",
+  "suggestedPrompts": [
+    "Reflektiere, warum ich vor jeder Entscheidung weitere Informationen suche.",
+    "Ich plane Puffer ein, damit ich Zusagen einhalte. Welche Bedeutung hat das?",
+    "Analysiere mit Means-End Chain, warum Kunden dieses Produkt kaufen."
+  ]
+}

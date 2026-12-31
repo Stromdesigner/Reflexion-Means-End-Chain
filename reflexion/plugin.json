@@ -1,0 +1,52 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "reflexion",
+  "version": "1.1.5",
+  "description": "Reflexion untersucht mit Means-End Chain und Why-How Laddering, welche Bedürfnisse hinter Kaufentscheidungen, Produkten oder Gewohnheiten stehen können. Der Frage-Antwort-Baum zeigt den Weg vom konkreten Nutzen zu persönlichen Werten und kennzeichnet Hypothesen.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Reflexion – Means-End Chain",
+        "shortDescription": "Vom Anlass zum Bedürfnis",
+        "longDescription": "Reflexion untersucht mit Means-End Chain und Why-How Laddering, welche Bedürfnisse hinter Kaufentscheidungen, Produkten oder Gewohnheiten stehen können. Der Frage-Antwort-Baum zeigt den Weg vom konkreten Nutzen zu persönlichen Werten und kennzeichnet Hypothesen.",
+        "category": "Productivity",
+        "capabilities": [],
+        "logo": "./assets/reflexion.svg",
+        "composerIcon": "./assets/reflexion.svg",
+        "defaultPrompt": [
+          "Reflektiere, warum ich vor jeder Entscheidung weitere Informationen suche.",
+          "Ich plane Puffer ein, damit ich Zusagen einhalte. Welche Bedeutung hat das?"
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Stromdesigner-Creator-1.0",
+  "repository": "https://github.com/Stromdesigner/Reflexion-Means-End-Chain",
+  "homepage": "https://github.com/Stromdesigner/Reflexion-Means-End-Chain#readme",
+  "keywords": [
+    "means-end chain",
+    "laddering",
+    "why-how laddering",
+    "customer needs",
+    "consumer behavior",
+    "user research",
+    "product discovery",
+    "qualitative interviews",
+    "self-reflection",
+    "motivation",
+    "decision making",
+    "human values",
+    "Bedürfnisanalyse",
+    "Kaufmotive",
+    "Selbstreflexion",
+    "Tiefenreflexion",
+    "Marktforschung",
+    "лэддеринг",
+    "анализ потребностей",
+    "мотивация",
+    "саморефлексия",
+    "поведение потребителей",
+    "ChatGPT",
+    "Codex"
+  ]
+}
